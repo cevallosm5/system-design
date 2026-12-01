@@ -10,8 +10,7 @@
 # Actions ("I understand my workflows, go ahead and enable them").
 name: ReservaU, ejercicio 1
 
-# TODO 1: cuando corre. En cada push y en cada pull request, solo si cambio
-# algo de la carpeta del laboratorio o este mismo archivo.
+
 on:
   push: 
     paths: 
