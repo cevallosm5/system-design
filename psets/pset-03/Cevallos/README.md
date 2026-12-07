@@ -6,7 +6,7 @@ ReservaU incorpora salas, inventario reservable, lista de espera y garantías. S
 
 ## Ejecución
 
-Desde `psets/pset-03/implementacion/`:
+Desde `psets/pset-03/Cevallos/implementacion/`:
 
 ```bash
 python3 simulacion.py
